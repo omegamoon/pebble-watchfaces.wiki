@@ -10,7 +10,7 @@ This repository is used for documentation, privacy information, support requests
 
 Omegamoon-VI is a configurable analog watchface inspired by bold retro instrument watches. It supports current weather, forecasts, customizable colors, an optional second hand, and battery-conscious Quiet Time settings.
 
-[Read about the Omegamoon-VI Watchface](https://github.com/omegamoon/pebble-watchfaces/wiki/Omegamoon-VI)
+[Read about the Omegamoon-VI Watchface](https://github.com/omegamoon/pebble-watchfaces/wiki/Omegamoon-vi)
 
 ## Privacy
 
